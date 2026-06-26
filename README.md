@@ -1,6 +1,6 @@
 # Miso 3D Cat
 
-A tiny interactive 3D cat made with Three.js.
+A family-friendly interactive 3D cat made with Three.js.
 
 [Live Demo](https://echoscarrie-lab.github.io/miso-3d-cat/)
 
