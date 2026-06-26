@@ -1,7 +1,11 @@
 # Miso 3D Cat
 
-A tiny public page for the latest offline Miso 3D cat build.
+A tiny interactive 3D cat made with Three.js.
 
-Source file copied from:
+## What It Does
 
-`/Users/carriechen/Downloads/miso-3d-offline 5.html`
+Miso is a playful browser-based 3D cat. You can rotate the scene, zoom in, make Miso meow, pounce, snack, drink milk, or spin.
+
+## How To Use
+
+Open `index.html` in a browser, or publish the project as a static page.
